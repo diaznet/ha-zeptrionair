@@ -22,8 +22,8 @@ CONF_LEARNED_UP: Final = "learned_up"
 CONF_LEARNED_DOWN: Final = "learned_down"
 
 DEFAULT_TRAVEL_TIME: Final = 30.0  # seconds
-# Milliseconds for a full 0-100 % dim. Reported for real dimmers, not verified on our hardware.
-DEFAULT_DIM_TIME: Final = 3400
+# Milliseconds for a full dim: about 5.5 s from 100 % to the minimum, measured on Feller dimmers.
+DEFAULT_DIM_TIME: Final = 5500
 DEFAULT_STEP_DURATION: Final = 250  # milliseconds of one cover step
 
 # Actions (services)

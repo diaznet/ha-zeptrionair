@@ -56,7 +56,7 @@ Tests run against a simulated device: `pytest --cov` with `requirements_test.txt
 
 ## Disclaimer
 
-Not affiliated with or endorsed by Feller AG or the Open Home Foundation. "zeptrion" and "zeptrionAIR" are trademarks of Feller AG. Thanks to [heldchen/ha-zeptrion-air](https://github.com/heldchen/ha-zeptrion-air) (MIT), the first integration to use the device WebSocket.
+Not affiliated with or endorsed by Feller AG or the Open Home Foundation. "zeptrion" and "zeptrionAIR" are trademarks of Feller AG. Thanks to [heldchen/ha-zeptrion-air](https://github.com/heldchen/ha-zeptrion-air) (MIT), the first integration to use the device WebSocket, and to [polar-gith](https://github.com/polar-gith) for captures and measurements of 3340-4-B units, dimmers and button faces without Smartfront.
 
 ## License
 

@@ -74,7 +74,7 @@
           "dim_time": "Gesamte Dimmzeit"
         },
         "data_description": {
-          "dim_time": "Millisekunden, um von 0 % auf 100 % zu dimmen (etwa 3400 bei Feller-Dimmern)."
+          "dim_time": "Millisekunden, um von 0 % auf 100 % zu dimmen (etwa 5500 bei Feller-Dimmern)."
         }
       }
     },

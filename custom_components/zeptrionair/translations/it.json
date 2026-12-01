@@ -74,7 +74,7 @@
           "dim_time": "Tempo di regolazione completo"
         },
         "data_description": {
-          "dim_time": "Millisecondi per passare da 0 % a 100 % (circa 3400 per i dimmer Feller)."
+          "dim_time": "Millisecondi per passare da 0 % a 100 % (circa 5500 per i dimmer Feller)."
         }
       }
     },

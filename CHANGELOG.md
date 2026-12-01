@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.2.2]
+
+### Changed
+- Default *Full dimming time* for dimmers raised from 3400 to 5500 ms, as measured on Feller dimmers by [polar-gith](https://github.com/polar-gith). A dimming time already saved in a dimmer's settings is kept.
+- Requires zeptrionair-api 0.2.1.
+
 ## [0.2.1]
 
 ### Fixed
@@ -85,7 +91,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Translations: English, German, French, Italian.
 - Local brand icon (Home Assistant 2026.3+).
 
-[Unreleased]: https://github.com/diaznet/ha-zeptrionair/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/diaznet/ha-zeptrionair/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/diaznet/ha-zeptrionair/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/diaznet/ha-zeptrionair/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/diaznet/ha-zeptrionair/compare/v0.1.3...v0.2.0
 [0.1.3]: https://github.com/diaznet/ha-zeptrionair/compare/v0.1.2...v0.1.3

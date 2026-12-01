@@ -74,7 +74,7 @@
           "dim_time": "Full dimming time"
         },
         "data_description": {
-          "dim_time": "Milliseconds to dim from 0 % to 100 % (about 3400 for Feller dimmers)."
+          "dim_time": "Milliseconds to dim from 0 % to 100 % (about 5500 for Feller dimmers)."
         }
       }
     },

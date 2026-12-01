@@ -17,8 +17,8 @@ from .conftest import SERIAL, entity_id, wait_for_state
 
 @pytest.fixture
 def channels() -> list[FakeChannel]:
-    # travel_time = full dim time of the fake (3.4 s, like the integration's default)
-    return [FakeChannel("3", name="Dining dimmer", travel_time=3.4)]
+    # travel_time = full dim time of the fake (5.5 s, like the integration's default)
+    return [FakeChannel("3", name="Dining dimmer", travel_time=5.5)]
 
 
 @pytest.fixture
@@ -46,7 +46,7 @@ async def test_dimmer_brightness(
     # Off -> "on" (100 %) -> dim down by 60 % of the full time.
     await _turn_on(hass, dimmer, **{ATTR_BRIGHTNESS: 102})
     await wait_for_state(hass, dimmer, lambda s: s.state == STATE_ON)
-    assert _posted(fake) == ["cmd=on", "cmd=dim_down_2040"]
+    assert _posted(fake) == ["cmd=on", "cmd=dim_down_3300"]
     state = hass.states.get(dimmer)
     assert state.attributes[ATTR_COLOR_MODE] == ColorMode.BRIGHTNESS
     assert state.attributes[ATTR_BRIGHTNESS] == 102  # optimistic, the zApp only says "100"
@@ -55,7 +55,7 @@ async def test_dimmer_brightness(
 
     # Already on: dim up from the known brightness, no flash to 100 %.
     await _turn_on(hass, dimmer, **{ATTR_BRIGHTNESS: 204})
-    assert _posted(fake)[-1] == "cmd=dim_up_1360"
+    assert _posted(fake)[-1] == "cmd=dim_up_2200"
     assert hass.states.get(dimmer).attributes[ATTR_BRIGHTNESS] == 204
 
     # A tiny change below the minimum timed command is only remembered.
